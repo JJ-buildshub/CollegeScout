@@ -22,6 +22,7 @@ export type SummerInterest =
   | "nursing"
   | "social-sciences"
   | "visual-arts"
+  | "music-performing"
   | "design-architecture"
   | "law-policy"
   | "research"
@@ -2121,6 +2122,93 @@ export const summerPrograms: SummerProgram[] = [
     officialUrl: "https://summerstudents.ucsf.edu/",
     lastVerified: VERIFIED_DEC,
   },
+  // --- Music added Dec 2026
+  {
+    id: "grammy-camp",
+    name: "Grammy Camp",
+    host: "GRAMMY Museum",
+    category: "university",
+    interests: ["music-performing", "business"],
+    cost: "Paid",
+    amount: null,
+    costNote: "Scholarships need the financial aid form in the application. Non-residential: campers must stay with a parent or guardian",
+    selectivity: "Selective (about 60 to 70 students per location)",
+    eligibility: {
+      grades: [9, 10, 11, 12],
+      gradesLabel: "Grades 9 to 12 (incoming freshmen not eligible)",
+      minAge: null,
+      citizenship: "U.S. resident",
+      location: null,
+    },
+    format: [{ kind: "in-person", place: "Nashville, Miami, Los Angeles, Seattle or New York" }],
+    dates: "One week between June 6 and Aug 14, 2027, by location",
+    startDate: "2027-06-06",
+    deadline: "2027-02-28",
+    deadlineNote: "Tracks include music business, production, songwriting, and instrumental or vocal performance",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Initial application with career track and location" },
+        { label: "Audition materials for your track" },
+        { label: "Video essay" },
+        { label: "Financial aid form, for scholarship consideration" },
+      ],
+    },
+    officialUrl: "https://grammymuseum.org/education/grammy-camp/",
+    lastVerified: VERIFIED_DEC,
+  },
+  {
+    id: "stanford-jazz-institute",
+    name: "Stanford Jazz Workshop: Jazz Institute",
+    host: "Stanford Jazz Workshop",
+    category: "university",
+    interests: ["music-performing"],
+    cost: "Paid",
+    amount: { text: "$1,925 tuition; $1,325 housing and meals", year: 2027 },
+    costNote: "Financial aid available; apply during registration",
+    selectivity: "Audition only",
+    eligibility: {
+      grades: null,
+      gradesLabel: "Ages 14 to 18; instrumentalists (including all woodwinds) and vocalists",
+      minAge: "14",
+      citizenship: null,
+      location: null,
+    },
+    format: [{ kind: "bay-area", place: "Stanford, CA" }],
+    dates: "July 25 to July 30, 2027",
+    startDate: "2027-07-25",
+    deadline: null,
+    deadlineNote: "Register, then send the audition recording within two weeks",
+    toSubmit: { year: 2027, items: [{ label: "Online registration" }, { label: "Audition recording, due two weeks after registering" }] },
+    officialUrl: "https://stanfordjazz.org/more-info/jazz-institute/",
+    lastVerified: VERIFIED_DEC,
+  },
+  {
+    id: "youngarts",
+    name: "YoungArts National Arts Competition (Classical Music, Jazz and more)",
+    host: "National YoungArts Foundation",
+    category: "build",
+    interests: ["music-performing", "visual-arts"],
+    cost: null,
+    amount: null,
+    costNote: "Application fee, or fee-waiver documentation. Ten disciplines; music covers classical, jazz and voice",
+    selectivity: "National competition",
+    eligibility: {
+      grades: [10, 11, 12],
+      gradesLabel: "Grades 10 to 12, or ages 15 to 18 on December 1 of the year you apply",
+      minAge: null,
+      citizenship: "U.S. citizen or permanent resident, or legally able to receive taxable income in the U.S.",
+      location: null,
+    },
+    format: [{ kind: "online" }],
+    dates: null,
+    startDate: null,
+    deadline: null,
+    deadlineNote: "The 2027 round closed Oct 6, 2026. The 2028 application opens in summer 2027",
+    toSubmit: null,
+    officialUrl: "https://youngarts.org/discipline/classical-music/",
+    lastVerified: VERIFIED_DEC,
+  },
 ];
 
 /**
@@ -2950,6 +3038,38 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
         "typically range from $4,000 to $5,000",
         "Will be 16 years old or older on June 1, 2027",
         "Will be enrolled in grades 10-12 or an accredited 2- or 4-year undergraduate program in Spring 2027",
+      ],
+    },
+  ],
+  "grammy-camp": [
+    {
+      url: "https://grammymuseum.org/education/grammy-camp/",
+      evidence: [
+        "Application deadline is February 28, 2027",
+        "Grammy Camp Nashville will be held from June 6 to June 12, 2027.",
+        "Grammy Camp New York will be held from August 8 to August 14, 2027.",
+        "you must be a U.S. resident currently enrolled in grades 9–12",
+        "incoming freshmen are not eligible",
+      ],
+    },
+  ],
+  "stanford-jazz-institute": [
+    {
+      url: "https://stanfordjazz.org/more-info/jazz-institute/",
+      evidence: [
+        "Jazz Institute is open by audition to instrumentalists and vocalists ages 14–18.",
+        "Tuition for six days of instruction: $1,925",
+        "Housing and meals: $1,325",
+        "Audition recordings are due two weeks after registering for the program.",
+      ],
+    },
+  ],
+  youngarts: [
+    {
+      url: "https://youngarts.org/discipline/classical-music/",
+      evidence: [
+        "I am in grades 10–12 or 15–18 years of age on December 1 of the year I am applying.",
+        "The 2028 YoungArts application opens in Summer 2027.",
       ],
     },
   ],
