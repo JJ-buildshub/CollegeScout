@@ -8,3 +8,7 @@ npm-debug.log*
 next-env.d.ts
 screenshots/
 test-results/
+
+# Claude Code: local worktrees and scheduler lock
+.claude/worktrees/
+.claude/scheduled_tasks.lock
