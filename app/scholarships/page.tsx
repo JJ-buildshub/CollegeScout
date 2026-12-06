@@ -6,6 +6,7 @@ import clsx from "clsx";
 import { ExternalLink, MapPin, Search } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import SaveToPlanButton from "@/components/SaveToPlanButton";
+import { useGradeFilter } from "@/lib/gradeFilter";
 import { areaMatch, lookupZip, type AreaMatch, type ZipLookup } from "@/lib/zipCounties";
 import {
   FEE_NOT_STATED,
@@ -269,7 +270,7 @@ function ScholarshipCard({
 
 export default function ScholarshipsPage() {
   const today = useToday();
-  const [grade, setGrade] = useState<ScholarshipGrade | null>(null);
+  const [grade, setGrade] = useGradeFilter();
   const [openOnly, setOpenOnly] = useState(false);
   const [order, setOrder] = useState<SortOrder>("soonest");
   const [query, setQuery] = useState("");

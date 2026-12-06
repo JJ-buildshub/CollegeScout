@@ -6,6 +6,8 @@ import { ExternalLink } from "lucide-react";
 import Link from "next/link";
 import PageHeader from "@/components/PageHeader";
 import SaveToPlanButton from "@/components/SaveToPlanButton";
+import { useGradeFilter } from "@/lib/gradeFilter";
+import type { Grade } from "@/lib/types";
 import {
   passionProjectIdeas,
   summerPrograms,
@@ -193,7 +195,9 @@ export default function SummerPage() {
   const [tab, setTab] = useState<SummerCategory>("work");
   const [cost, setCost] = useState("all");
   const [interest, setInterest] = useState("all");
-  const [grade, setGrade] = useState("all");
+  const [gradeFilter, setGradeFilter] = useGradeFilter();
+  const grade = gradeFilter === null ? "all" : String(gradeFilter);
+  const setGrade = (value: string) => setGradeFilter(value === "all" ? null : (Number(value) as Grade));
   const [place, setPlace] = useState("all");
   const [sort, setSort] = useState<SummerSort>("deadline-soonest");
 
