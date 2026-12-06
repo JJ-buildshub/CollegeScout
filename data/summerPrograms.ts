@@ -222,10 +222,10 @@ export const summerPrograms: SummerProgram[] = [
     format: [{ kind: "in-person", place: "Seattle, WA" }],
     dates: null,
     startDate: null,
-    deadline: null,
-    deadlineNote: "2027 details to be posted in November",
+    deadline: "2027-03-08",
+    deadlineNote: "Applications open Jan 11, 2027. Recommendations due by the same deadline",
     toSubmit: {
-      year: 2026,
+      year: 2027,
       items: [
         { label: "Online form with short essays" },
         { label: "School transcript (PDF)" },
@@ -235,7 +235,7 @@ export const summerPrograms: SummerProgram[] = [
       ],
     },
     officialUrl: "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html",
-    lastVerified: VERIFIED,
+    lastVerified: "2026-12-01",
   },
   {
     id: "ucsf-hip",
@@ -342,21 +342,21 @@ export const summerPrograms: SummerProgram[] = [
     category: "work",
     interests: ["engineering", "cs-ai", "data-science", "research"],
     cost: "Stipend",
-    amount: null,
+    amount: { text: "$500 per week", year: 2027 },
     costNote: null,
     selectivity: "Selective",
     eligibility: {
       grades: [10, 11, 12],
       gradesLabel: "Current 10th, 11th and 12th graders",
-      minAge: null,
+      minAge: "16 by June 14, 2027",
       citizenship: null,
       location: "Northern California students; priority within 30 miles of the lab",
     },
     format: [{ kind: "bay-area", place: "Berkeley, CA" }],
-    dates: null,
+    dates: "Mid June to late July 2027 (exact dates posted in February)",
     startDate: null,
     deadline: null,
-    deadlineNote: null,
+    deadlineNote: "Applications open early February 2027",
     toSubmit: {
       year: 2026,
       items: [
@@ -366,7 +366,7 @@ export const summerPrograms: SummerProgram[] = [
       ],
     },
     officialUrl: "https://k12education.lbl.gov/programs/high-school/experiences-in-research",
-    lastVerified: VERIFIED,
+    lastVerified: "2026-12-01",
   },
   {
     id: "llnl-biotech",
@@ -444,7 +444,7 @@ export const summerPrograms: SummerProgram[] = [
     category: "university",
     interests: ["many-subjects", "cs-ai", "engineering", "math"],
     cost: "Paid",
-    amount: { text: "$3,200", year: 2026 },
+    amount: { text: "$3,250", year: 2027 },
     costNote: "Financial aid available",
     selectivity: "Selective",
     eligibility: {
@@ -455,20 +455,20 @@ export const summerPrograms: SummerProgram[] = [
       location: null,
     },
     format: [{ kind: "online" }],
-    dates: null,
-    startDate: null,
-    deadline: null,
+    dates: "Two-week online sessions: June 14 to 25 or July 12 to 23, 2027",
+    startDate: "2027-06-14",
+    deadline: "2027-03-04",
     deadlineNote: null,
     toSubmit: {
-      year: 2026,
+      year: 2027,
       items: [
         { label: "Online application form" },
         { label: "Unofficial transcripts" },
         { label: "$65 application fee (waivers available)" },
       ],
     },
-    officialUrl: "https://summerinstitutes.spcs.stanford.edu/",
-    lastVerified: VERIFIED,
+    officialUrl: "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+    lastVerified: "2026-12-05",
   },
   {
     id: "stanford-sumac",
@@ -477,7 +477,7 @@ export const summerPrograms: SummerProgram[] = [
     category: "university",
     interests: ["math"],
     cost: "Paid",
-    amount: { text: "$8,950 residential, $3,750 online", year: 2026 },
+    amount: { text: "$9,220 residential, $3,865 online", year: 2027 },
     costNote: "Financial aid available",
     selectivity: "Selective",
     eligibility: {
@@ -488,22 +488,23 @@ export const summerPrograms: SummerProgram[] = [
       location: null,
     },
     format: [{ kind: "bay-area", place: "Stanford, CA" }, { kind: "online" }],
-    dates: null,
-    startDate: null,
-    deadline: null,
+    dates: "Online June 14 to July 2 or July 5 to 23; residential June 20 to July 16, 2027",
+    startDate: "2027-06-14",
+    deadline: "2027-01-07",
     deadlineNote: null,
     toSubmit: {
-      year: 2026,
+      year: 2027,
       items: [
         { label: "Online application form" },
         { label: "Unofficial transcripts" },
         { label: "Recommendation from a math teacher" },
+        { label: "Admission exam (proof-based problems, worked at home)" },
         { label: "$65 application fee (waivers available)" },
         { label: "Video essay (optional)" },
       ],
     },
-    officialUrl: "https://sumac.spcs.stanford.edu/",
-    lastVerified: VERIFIED,
+    officialUrl: "https://sumac.spcs.stanford.edu/sumac-admissions",
+    lastVerified: "2026-12-01",
   },
   {
     id: "berkeley-pre-college",
@@ -513,20 +514,20 @@ export const summerPrograms: SummerProgram[] = [
     interests: ["many-subjects"],
     cost: "Paid",
     amount: { text: "$635 per unit, plus fees", year: 2026 },
-    costNote: null,
+    costNote: "2027 fees not posted yet",
     selectivity: "Selective",
     eligibility: {
       grades: [10, 11],
       gradesLabel: "Have finished 10th or 11th grade by the start of classes",
-      minAge: null,
+      minAge: "16 by June 20, 2027",
       citizenship: null,
       location: "Commuter track is for Bay Area students; residential and virtual tracks are also offered",
     },
     format: [{ kind: "bay-area", place: "Berkeley, CA" }, { kind: "online" }],
     dates: null,
     startDate: null,
-    deadline: null,
-    deadlineNote: null,
+    deadline: "2027-05-31",
+    deadlineNote: "Applications open Feb 16, 2027",
     toSubmit: {
       year: 2026,
       items: [
@@ -534,8 +535,8 @@ export const summerPrograms: SummerProgram[] = [
         { label: "High school transcript (PDF)" },
       ],
     },
-    officialUrl: "https://precollege.berkeley.edu/",
-    lastVerified: VERIFIED,
+    officialUrl: "https://precollege.berkeley.edu/commuter",
+    lastVerified: "2026-12-01",
   },
   {
     id: "cosmos",
@@ -578,8 +579,8 @@ export const summerPrograms: SummerProgram[] = [
     category: "university",
     interests: ["research", "engineering", "biology", "social-sciences"],
     cost: "Paid",
-    amount: null,
-    costNote: "$68 application fee, waivers on request. 2027 program costs to be posted by December 2026",
+    amount: { text: "$4,250 tuition, plus $7,350 full-week housing or $5,250 weekly commuter housing", year: 2027 },
+    costNote: "$68 application fee and $750 deposit. Need-based aid covers up to 100% for qualifying scholars",
     selectivity: "Selective",
     eligibility: {
       grades: [9, 10, 11],
@@ -598,12 +599,12 @@ export const summerPrograms: SummerProgram[] = [
       items: [
         { label: "Online application with essays" },
         { label: "Unofficial transcript" },
-        { label: "Reference from a teacher or mentor", due: "2027-03-05" },
+        { label: "Reference from a teacher, advisor, coach or mentor", due: "2027-03-05" },
         { label: "$68 application fee (waivers on request)" },
       ],
     },
     officialUrl: "https://sip.ucsc.edu/applying-to-sip/",
-    lastVerified: VERIFIED,
+    lastVerified: "2026-12-05",
   },
   {
     id: "rsi",
@@ -640,7 +641,7 @@ export const summerPrograms: SummerProgram[] = [
       ],
     },
     officialUrl: "https://www.cee.org/programs/research-science-institute",
-    lastVerified: VERIFIED,
+    lastVerified: "2026-12-01",
   },
   {
     id: "cmu-sams",
@@ -900,7 +901,7 @@ export const summerPrograms: SummerProgram[] = [
     category: "university",
     interests: ["medicine-health"],
     cost: "Paid",
-    amount: { text: "$4,120 residential, $3,490 commuter", year: 2026 },
+    amount: { text: "$4,433 residential (tuition and meals), $3,699 commuter", year: 2027 },
     costNote: null,
     selectivity: "Application required",
     eligibility: {
@@ -911,13 +912,13 @@ export const summerPrograms: SummerProgram[] = [
       location: null,
     },
     format: [{ kind: "in-person", place: "Washington, DC" }],
-    dates: null,
-    startDate: null,
+    dates: "One-week sessions: June 20 to 26, June 27 to July 3, or July 11 to 17, 2027",
+    startDate: "2027-06-20",
     deadline: null,
-    deadlineNote: "2027 offerings to be posted Nov 16, 2026",
+    deadlineNote: null,
     toSubmit: null,
     officialUrl: "https://summer.georgetown.edu/programs/SHS19/medical-academy/",
-    lastVerified: VERIFIED,
+    lastVerified: "2026-12-01",
   },
 
   // --- Build Your Own
@@ -941,8 +942,8 @@ export const summerPrograms: SummerProgram[] = [
     format: [{ kind: "bay-area", place: "Berkeley, CA" }],
     dates: "June 13 to 26, or June 27 to July 10, 2027",
     startDate: "2027-06-13",
-    deadline: "2026-11-29",
-    deadlineNote: "Applications open Nov 2. Teacher recommendations due Dec 4, 2026",
+    deadline: "2027-01-10",
+    deadlineNote: "Round 2. Applications open Dec 7, 2026; the priority round closed Nov 29, 2026. Decisions from Feb 5, 2027",
     toSubmit: {
       year: 2027,
       items: [
@@ -950,11 +951,11 @@ export const summerPrograms: SummerProgram[] = [
         { label: "One essay (500 words or less)" },
         { label: "Two-minute video essay" },
         { label: "Transcript covering the past two years" },
-        { label: "Two teacher recommendations", due: "2026-12-04" },
+        { label: "Two teacher recommendations" },
       ],
     },
     officialUrl: "https://haas.berkeley.edu/business-academy/high-school/high-school-entrepreneurship/apply-now-copy/",
-    lastVerified: VERIFIED,
+    lastVerified: "2026-12-05",
   },
   {
     id: "launchx",
@@ -1195,7 +1196,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     },
     {
       url: "https://www.fredhutch.org/en/education-training/high-school-students/summer-high-school-internship-program.html",
-      evidence: ["Information on the 2027 program will be posted in November.", "Be 16 years or older by start of program"],
+      evidence: ["The 2027 application portal will open here on Monday, January 11 and close on Monday, March 8, at 11:59 pm Pacific Time.", "Be 16 years or older by start of program"],
     },
   ],
   "ucsf-hip": [
@@ -1235,7 +1236,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     },
     {
       url: "https://k12education.lbl.gov/programs/high-school/experiences-in-research",
-      evidence: ["Applications are closed for Summer 2026.", "paid internships"],
+      evidence: ["Applications will open early February 2027.", "paid internships", "$500", "Applicants must be at least 16 years old by June 14, 2027.", "Internship dates are from mid June - late July."],
     },
   ],
   asdrp: [
@@ -1279,30 +1280,30 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
   ],
   "stanford-summer-institutes": [
     {
-      url: "https://summerinstitutes.spcs.stanford.edu/admissions",
-      evidence: ["We require unofficial transcripts", "$65 Application Fee"],
+      url: "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+      evidence: ["We require unofficial transcripts", "$65 Application Fee", "Application Deadline Thursday, March 4, 2027 at 11:59pm Pacific Time"],
     },
     {
       url: "https://summerinstitutes.spcs.stanford.edu/",
-      evidence: ["Our application for the 2026 Stanford Pre-Collegiate Summer Institutes is now closed."],
+      evidence: ["Our application for the 2027 Stanford Pre-Collegiate Summer Institutes is now open.", "Session One Monday, June 14-Friday, June 25, 2027", "Session Two Monday, July 12-Friday, July 23, 2027"],
     },
     {
-      url: "https://summerinstitutes.spcs.stanford.edu/tuition-and-financial-aid",
-      evidence: ["Tuition for Stanford Pre-Collegiate Summer Institutes is $3,200."],
+      url: "https://summerinstitutes.spcs.stanford.edu/si-tuition",
+      evidence: ["Tuition for Stanford Pre-Collegiate Summer Institutes is $3,250."],
     },
   ],
   "stanford-sumac": [
     {
       url: "https://sumac.spcs.stanford.edu/sumac-admissions",
-      evidence: ["We require one online recommendation form from a math teacher.", "$65 Application Fee"],
+      evidence: ["We require one online recommendation form from a math teacher.", "$65 Application Fee", "Application Deadline Thursday, January 7, 2027 at 11:59 pm Pacific Time", "The admission exam is a collection of challenging proof-based math problems"],
     },
     {
       url: "https://sumac.spcs.stanford.edu/",
-      evidence: ["Our application for the 2026 Stanford University Mathematics Camp is now closed."],
+      evidence: ["Our application for the 2027 Stanford University Mathematics Camp (SUMaC) is now open.", "Session One: Online Monday, June 14-Friday, July 2, 2027", "Session Two: Online Monday, July 5-Friday, July 23, 2027", "Session One: Residential Sunday, June 20-Friday, July 16, 2027"],
     },
     {
-      url: "https://sumac.spcs.stanford.edu/tuition-and-financial-aid-sumac",
-      evidence: ["Online: $3,750", "Residential $8,950"],
+      url: "https://sumac.spcs.stanford.edu/sumac-tuition",
+      evidence: ["Online Program Tuition $3,865", "Residential Program Tuition $9,220"],
     },
   ],
   "berkeley-pre-college": [
@@ -1312,7 +1313,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     },
     {
       url: "https://precollege.berkeley.edu/commuter",
-      evidence: ["Application deadline: Monday, June 1, 2026 11:59pm (Pacific Time)", "Have completed 10th or 11th grade by the start of summer classes", "$635"],
+      evidence: ["Application opens: Tuesday, February 16, 2027", "Application deadline: Monday, May 31, 2027 11:59pm (Pacific Time)", "Have completed 10th or 11th grade by the start of summer classes", "Must be 16 years of age on or before June 20, 2027", "$635", "2027 fees coming soon"],
     },
   ],
   cosmos: [
@@ -1328,11 +1329,11 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
   "ucsc-sip": [
     {
       url: "https://sip.ucsc.edu/applying-to-sip/",
-      evidence: ["One reference from a teacher or mentor", "Friday, March 5, 2027"],
+      evidence: ["One reference from a teacher, advisor, coach, or mentor", "Friday, March 5, 2027"],
     },
     {
       url: "https://sip.ucsc.edu/applying-to-sip/",
-      evidence: ["Friday, February 26, 2027 at 12:00 noon PST", "Program costs for 2027 will become available by December, 2026.", "US $68 for SIP 2027"],
+      evidence: ["Friday, February 26, 2027 at 12:00 noon PST", "SIP 2027 Tuition & Fees", "US $68 for SIP 2027"],
     },
   ],
   rsi: [
@@ -1342,7 +1343,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     },
     {
       url: "https://www.cee.org/programs/research-science-institute",
-      evidence: ["Applications for RSI 2027 are open through 11:59pm December 11, 2026.", "In 2027, CEE is expanding the RSI to Stanford for 50 young scholars."],
+      evidence: ["Applications for RSI 2027 are open through 11:59pm E.T. December 11, 2026.", "In 2027, CEE is expanding the RSI to Stanford for 50 young scholars."],
     },
     {
       url: "https://www.cee.org/programs/research-science-institute-rsi/rsi-application-faqs",
@@ -1444,7 +1445,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
   "georgetown-medical-academy": [
     {
       url: "https://summer.georgetown.edu/programs/SHS19/medical-academy/",
-      evidence: ["Check back on November 16 for our offerings", "$4,120", "$3,490"],
+      evidence: ["Residential Tuition & Meals $4,433", "Commuter Tuition $3,699", "Session I: June 20-26, 2027", "Session II: June 27-July 3, 2027", "Session III: July 11-17, 2027"],
     },
   ],
   "berkeley-bbay": [
@@ -1454,11 +1455,11 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     },
     {
       url: "https://haas.berkeley.edu/business-academy/high-school/high-school-entrepreneurship/apply-now-copy/",
-      evidence: ["Applications open: November 02 – November 29, 2026", "HSEN 1: June 13 – June 26, 2027"],
+      evidence: ["Priority Application Deadline: November 29, 2026", "Round 2 Application Window: December 7, 2026 at 8:00 AM - January 10, 2027", "Decisions Release: Starting February 05, 2027", "HSEN 1: June 13 – June 26, 2027"],
     },
     {
       url: "https://haas.berkeley.edu/business-academy/high-school/high-school-entrepreneurship/dates-fees/",
-      evidence: ["In-state: $7,750", "Out-of-state: $8,250"],
+      evidence: ["In-state tuition: $7,750", "Out-of-state tuition: $8,250"],
     },
   ],
   launchx: [
