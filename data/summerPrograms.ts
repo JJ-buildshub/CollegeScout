@@ -2288,6 +2288,58 @@ export const summerPrograms: SummerProgram[] = [
     officialUrl: "https://tellurideassociation.org/news/tass-pause-2027/",
     lastVerified: VERIFIED_DEC,
   },
+  {
+    id: "cmea-bay-solo-ensemble",
+    name: "CMEA Bay Section Solo & Ensemble Festival",
+    host: "California Music Educators Association, Bay Section",
+    category: "build",
+    interests: ["music-performing"],
+    cost: "Paid",
+    amount: null,
+    costNote: "Entry fee paid through your school. Your music director registers you",
+    selectivity: "Open to students whose director enters them; rated by an adjudicator",
+    eligibility: {
+      grades: [9, 10, 11, 12],
+      gradesLabel: "Students entered by a CMEA-member music director",
+      minAge: null,
+      citizenship: null,
+      location: "Bay Area schools",
+    },
+    format: [{ kind: "bay-area", place: "Acalanes HS (Lafayette) or San Jose State" }],
+    dates: "Feb 27, 2027 (Acalanes) or Mar 6, 2027 (San Jose State)",
+    startDate: "2027-02-27",
+    deadline: "2027-01-25",
+    deadlineNote: "Registration closes Jan 25 for Acalanes and Feb 1 for San Jose State. A Superior rating can qualify you for the state festival",
+    toSubmit: null,
+    officialUrl: "https://cmeabaysection.org/festivals/solo-ensemble-festivals/",
+    lastVerified: VERIFIED_DEC,
+  },
+  {
+    id: "california-all-state",
+    name: "California All-State Honor Ensembles",
+    host: "CBDA, CODA and CCDA, at the CASMEC conference",
+    category: "build",
+    interests: ["music-performing"],
+    cost: null,
+    amount: null,
+    costNote: "Auditions are submitted through your school's music director",
+    selectivity: "Statewide audition",
+    eligibility: {
+      grades: [9, 10, 11, 12],
+      gradesLabel: "High school band, orchestra, jazz and choir students",
+      minAge: null,
+      citizenship: null,
+      location: "California schools",
+    },
+    format: [{ kind: "in-person", place: "California (CASMEC conference)" }],
+    dates: null,
+    startDate: null,
+    deadline: null,
+    deadlineNote: "The 2027 ensembles have been selected. Auditions run each fall; ask your music director for the next cycle",
+    toSubmit: null,
+    officialUrl: "https://cbda.org/all-state-ensembles/",
+    lastVerified: VERIFIED_DEC,
+  },
 ];
 
 /**
@@ -3172,6 +3224,27 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     {
       url: "https://tellurideassociation.org/our-programs/high-school-students/",
       evidence: ["Participants must be at least age 15 at the start of the program and no older than 17 by the end of the program."],
+    },
+  ],
+  "cmea-bay-solo-ensemble": [
+    {
+      url: "https://cmeabaysection.org/festivals/solo-ensemble-festivals/",
+      evidence: [
+        "Saturday, February 27th, 2027",
+        "Registration will close on January 25, 2027",
+        "Saturday, March 6th, 2027",
+        "Registration will close on February 1, 2027",
+      ],
+    },
+  ],
+  "california-all-state": [
+    {
+      url: "https://cbda.org/all-state-ensembles/",
+      evidence: ["California currently offers the opportunity to audition and participate in 18 All-State Ensembles."],
+    },
+    {
+      url: "https://cbda.org/",
+      evidence: ["Congratulations to the 2027 All-State Honor Bands!"],
     },
   ],
 };
