@@ -6,6 +6,8 @@ import clsx from "clsx";
 import { ExternalLink, MapPin, Search } from "lucide-react";
 import PageHeader from "@/components/PageHeader";
 import SaveToPlanButton from "@/components/SaveToPlanButton";
+import { useGradeFilter } from "@/lib/gradeFilter";
+import { readSessionFilter, useSessionFilter } from "@/lib/sessionFilter";
 import { areaMatch, lookupZip, type AreaMatch, type ZipLookup } from "@/lib/zipCounties";
 import {
   FEE_NOT_STATED,
@@ -269,16 +271,22 @@ function ScholarshipCard({
 
 export default function ScholarshipsPage() {
   const today = useToday();
-  const [grade, setGrade] = useState<ScholarshipGrade | null>(null);
-  const [openOnly, setOpenOnly] = useState(false);
-  const [order, setOrder] = useState<SortOrder>("soonest");
-  const [query, setQuery] = useState("");
-  // Scout links to a program as /scholarships?q=<name>.
+  const [grade, setGrade] = useGradeFilter();
+  const [openOnly, setOpenOnly] = useSessionFilter<boolean>("scholarships.openOnly", false);
+  const [order, setOrder] = useSessionFilter<SortOrder>("scholarships.order", "soonest", ["soonest", "latest", "biggest", "smallest"]);
+  const [query, setQuery] = useSessionFilter<string>("scholarships.query", "");
+  const [where, setWhere] = useSessionFilter<"all" | "national" | "local">("scholarships.where", "all", ["all", "national", "local"]);
+  // Scout and the deadlines page link to a program as /scholarships?q=<name>, which replaces a kept search.
+  // That program always shows: a kept Where choice that would hide it goes back to Anywhere.
   useEffect(() => {
     const q = new URLSearchParams(window.location.search).get("q");
-    if (q) setQuery(q);
+    if (!q) return;
+    setQuery(q);
+    const target = scholarships.find((program) => program.name === q);
+    const keptWhere = readSessionFilter("scholarships.where");
+    if (target && !target.statewide && (keptWhere === "national" || keptWhere === "local") && (keptWhere === "local") !== Boolean(target.local)) setWhere("all");
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-  const [where, setWhere] = useState<"all" | "national" | "local">("all");
   const [zip, setZip] = useSavedZip();
   const place = useMemo(() => lookupZip(zip), [zip]);
 

@@ -6,6 +6,9 @@ import { ExternalLink } from "lucide-react";
 import Link from "next/link";
 import PageHeader from "@/components/PageHeader";
 import SaveToPlanButton from "@/components/SaveToPlanButton";
+import { useGradeFilter } from "@/lib/gradeFilter";
+import { useSessionFilter } from "@/lib/sessionFilter";
+import type { Grade } from "@/lib/types";
 import {
   passionProjectIdeas,
   summerPrograms,
@@ -190,12 +193,14 @@ function ProjectGuide() {
 
 export default function SummerPage() {
   const today = useToday();
-  const [tab, setTab] = useState<SummerCategory>("work");
-  const [cost, setCost] = useState("all");
-  const [interest, setInterest] = useState("all");
-  const [grade, setGrade] = useState("all");
-  const [place, setPlace] = useState("all");
-  const [sort, setSort] = useState<SummerSort>("deadline-soonest");
+  const [tab, setTab] = useSessionFilter<SummerCategory>("summer.tab", "work", TABS.map((t) => t.id));
+  const [cost, setCost] = useSessionFilter<string>("summer.cost", "all", ["all", "Free", "Stipend", "Paid"]);
+  const [interest, setInterest] = useSessionFilter<string>("summer.interest", "all", ["all", ...summerInterests]);
+  const [gradeFilter, setGradeFilter] = useGradeFilter();
+  const grade = gradeFilter === null ? "all" : String(gradeFilter);
+  const setGrade = (value: string) => setGradeFilter(value === "all" ? null : (Number(value) as Grade));
+  const [place, setPlace] = useSessionFilter<string>("summer.place", "all", ["all", "bay-area", "online", "travel"]);
+  const [sort, setSort] = useSessionFilter<SummerSort>("summer.sort", "deadline-soonest", ["deadline-soonest", "deadline-latest", "start-soonest"]);
 
   const shown = useMemo(
     () =>

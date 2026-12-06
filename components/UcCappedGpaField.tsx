@@ -1,6 +1,6 @@
 "use client";
 
-import { ExternalLink, Info } from "lucide-react";
+import { ExternalLink } from "lucide-react";
 
 const UC_GPA_REQUIREMENT_URL =
   "https://admission.universityofcalifornia.edu/admission-requirements/first-year-requirements/gpa-requirement.html";
@@ -15,6 +15,9 @@ const UC_GPA_REQUIREMENT_URL =
  * a number the student calculated themselves, using UC's actual A-G
  * methodology (course-by-course grade points plus eligible honors bonus
  * points) — never computed by CollegeScout.
+ *
+ * Rendered inside My Fit's "Applying to a University of California campus?"
+ * disclosure, so it carries no card of its own.
  */
 export default function UcCappedGpaField({
   value,
@@ -24,16 +27,13 @@ export default function UcCappedGpaField({
   onChange: (value: number | null) => void;
 }) {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-card">
+    <div className="space-y-3">
+      <p className="text-sm leading-relaxed text-slate-500">
+        UC campuses use their own capped GPA, worked out course by course. Enter it only if you&apos;ve
+        calculated it with UC&apos;s method — CollegeScout never works it out from your school GPA.
+      </p>
       <label className="block">
-        <div className="text-sm font-bold text-navy-900">
-          UC capped weighted GPA <span className="font-normal text-slate-500">(optional)</span>
-        </div>
-        <p className="mt-1 text-xs leading-relaxed text-slate-500">
-          Enter this only if you have calculated it using UC&apos;s A-G methodology. CollegeScout does not
-          calculate it from your school GPA — your school-reported unweighted or weighted GPA is never
-          compared against UC&apos;s eligibility minimums or a campus&apos;s published GPA range.
-        </p>
+        <span className="font-semibold text-navy-900">UC capped weighted GPA</span>
         <input
           type="number"
           inputMode="decimal"
@@ -43,30 +43,22 @@ export default function UcCappedGpaField({
           value={value ?? ""}
           placeholder="e.g. 4.15"
           onChange={(e) => onChange(e.target.value === "" ? null : parseFloat(e.target.value))}
-          className="mt-3 w-32 rounded-lg border border-slate-200 px-3 py-2.5 text-sm outline-none focus:ring-2 focus:ring-gold-500"
+          className="mt-2 block w-32 rounded-xl border-2 border-slate-200 bg-white px-3 py-2.5 text-base text-navy-900 outline-none focus:border-navy-900"
         />
       </label>
-
       <a
         href={UC_GPA_REQUIREMENT_URL}
         target="_blank"
         rel="noopener noreferrer"
-        className="mt-3 inline-flex items-center gap-1.5 text-xs font-semibold text-navy-900 hover:text-navy-700"
+        className="inline-flex min-h-[44px] items-center gap-1.5 text-sm font-semibold text-navy-900 underline underline-offset-2 hover:text-navy-700"
       >
-        UC&apos;s official GPA calculation guidance <ExternalLink className="h-3 w-3" />
+        How UC calculates it <ExternalLink className="h-3.5 w-3.5" />
       </a>
-
-      <div className="mt-3 flex items-start gap-1.5 rounded-lg bg-slate-50 px-3 py-2 text-[11px] leading-snug text-slate-500">
-        <Info className="mt-0.5 h-3 w-3 shrink-0" />
-        {value === null ? (
-          <span>
-            Without this, UC campuses below show a &quot;Limited-data estimate&quot; from admit rate alone —
-            UC doesn&apos;t consider your school-reported GPA or SAT/ACT scores for admission.
-          </span>
-        ) : (
-          <span>UC campuses below compare this number to their published UC-capped GPA range. Your SAT/ACT score is still never used for them.</span>
-        )}
-      </div>
+      <p className="text-sm text-slate-500">
+        {value === null
+          ? "Without it, UC campuses show a limited-data estimate from admit rate alone — UC doesn't consider your school-reported GPA or SAT/ACT scores."
+          : "UC campuses compare this number with their published UC capped GPA range. Your SAT/ACT score is never used for them."}
+      </p>
     </div>
   );
 }

@@ -342,18 +342,18 @@ export const summerPrograms: SummerProgram[] = [
     category: "work",
     interests: ["engineering", "cs-ai", "data-science", "research"],
     cost: "Stipend",
-    amount: null,
+    amount: { text: "$500 per week", year: 2027 },
     costNote: null,
     selectivity: "Selective",
     eligibility: {
       grades: [11, 12],
       gradesLabel: "Current 11th and 12th graders",
-      minAge: null,
+      minAge: "16 by June 14, 2027",
       citizenship: null,
       location: "Northern California students; priority within 30 miles of the lab",
     },
     format: [{ kind: "bay-area", place: "Berkeley, CA" }],
-    dates: null,
+    dates: "Mid June to late July 2027 (exact dates posted in February)",
     startDate: null,
     deadline: null,
     deadlineNote: "Applications open in early February 2027; deadline not posted yet",
@@ -366,7 +366,7 @@ export const summerPrograms: SummerProgram[] = [
       ],
     },
     officialUrl: "https://k12education.lbl.gov/programs/high-school/experiences-in-research",
-    lastVerified: "2026-12-04",
+    lastVerified: "2026-12-05",
   },
   {
     id: "llnl-biotech",
@@ -786,6 +786,40 @@ export const summerPrograms: SummerProgram[] = [
     officialUrl: "https://pageprogram.senate.gov/apply/",
     lastVerified: "2026-12-04",
   },
+  {
+    id: "nasa-sees",
+    name: "NASA SEES High School Summer Intern Program",
+    host: "UT Austin Center for Space Research, funded by NASA",
+    category: "work",
+    interests: ["research", "engineering", "data-science"],
+    cost: null,
+    amount: null,
+    costNote: "Places are by scholarship or fee-based. A limited number of travel scholarships to Texas",
+    selectivity: "Selective",
+    eligibility: {
+      grades: [10, 11],
+      gradesLabel: "Current sophomores or juniors who haven't been a SEES intern before",
+      minAge: null,
+      citizenship: "U.S. citizen",
+      location: null,
+    },
+    format: [{ kind: "online" }, { kind: "in-person", place: "Austin, TX" }],
+    dates: null,
+    startDate: null,
+    deadline: null,
+    deadlineNote: "2027 dates not posted yet. The 2026 deadline was Feb 22",
+    toSubmit: {
+      year: 2026,
+      items: [
+        { label: "Online application with essays" },
+        { label: "Short introduction video (YouTube link)" },
+        { label: "Unofficial transcript or report card" },
+        { label: "Recommendation form from a teacher, counselor or principal" },
+      ],
+    },
+    officialUrl: "https://csr.utexas.edu/education-outreach/high-school-internships/sees/",
+    lastVerified: "2026-12-05",
+  },
   // --- University Programs
   {
     id: "stanford-summer-institutes",
@@ -807,18 +841,18 @@ export const summerPrograms: SummerProgram[] = [
     format: [{ kind: "online" }],
     dates: "June 14 to 25, or July 12 to 23, 2027 (one course per summer)",
     startDate: "2027-06-14",
-    deadline: null,
-    deadlineNote: "Applications for 2027 are open; deadline is on the admissions page",
+    deadline: "2027-03-04",
+    deadlineNote: null,
     toSubmit: {
-      year: 2026,
+      year: 2027,
       items: [
         { label: "Online application form" },
         { label: "Unofficial transcripts" },
         { label: "$65 application fee (waivers available)" },
       ],
     },
-    officialUrl: "https://summerinstitutes.spcs.stanford.edu/",
-    lastVerified: "2026-12-04",
+    officialUrl: "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+    lastVerified: "2026-12-05",
   },
   {
     id: "stanford-sumac",
@@ -853,7 +887,7 @@ export const summerPrograms: SummerProgram[] = [
         { label: "Video essay (optional)" },
       ],
     },
-    officialUrl: "https://sumac.spcs.stanford.edu/",
+    officialUrl: "https://sumac.spcs.stanford.edu/sumac-admissions",
     lastVerified: "2026-12-04",
   },
   {
@@ -864,7 +898,7 @@ export const summerPrograms: SummerProgram[] = [
     interests: ["many-subjects"],
     cost: "Paid",
     amount: { text: "$635 per unit, plus fees", year: 2026 },
-    costNote: null,
+    costNote: "2027 fees not posted yet",
     selectivity: "Selective",
     eligibility: {
       grades: [10, 11],
@@ -877,7 +911,7 @@ export const summerPrograms: SummerProgram[] = [
     dates: null,
     startDate: null,
     deadline: "2027-05-31",
-    deadlineNote: "Applications open Feb 16, 2027. 2027 fees not posted yet",
+    deadlineNote: "Applications open Feb 16, 2027",
     toSubmit: {
       year: 2026,
       items: [
@@ -885,7 +919,7 @@ export const summerPrograms: SummerProgram[] = [
         { label: "High school transcript (PDF)" },
       ],
     },
-    officialUrl: "https://precollege.berkeley.edu/",
+    officialUrl: "https://precollege.berkeley.edu/commuter",
     lastVerified: "2026-12-04",
   },
   {
@@ -929,8 +963,8 @@ export const summerPrograms: SummerProgram[] = [
     category: "university",
     interests: ["research", "engineering", "biology", "social-sciences"],
     cost: "Paid",
-    amount: null,
-    costNote: "$68 application fee, waivers on request. 2027 tuition and fees are posted as a PDF on the application page",
+    amount: { text: "$4,250 tuition, plus $7,350 full-week housing or $5,250 weekly commuter housing", year: 2027 },
+    costNote: "$68 application fee and $750 deposit. Need-based aid covers up to 100% for qualifying scholars",
     selectivity: "Selective",
     eligibility: {
       grades: [9, 10, 11],
@@ -954,7 +988,7 @@ export const summerPrograms: SummerProgram[] = [
       ],
     },
     officialUrl: "https://sip.ucsc.edu/applying-to-sip/",
-    lastVerified: "2026-12-04",
+    lastVerified: "2026-12-05",
   },
   {
     id: "rsi",
@@ -1452,6 +1486,107 @@ export const summerPrograms: SummerProgram[] = [
     lastVerified: "2026-12-04",
   },
 
+  {
+    id: "wolfram-summer-research",
+    name: "Wolfram Summer Research Program",
+    host: "Wolfram",
+    category: "university",
+    interests: ["cs-ai", "math", "research"],
+    cost: "Paid",
+    amount: { text: "$6,500 including room and board", year: 2027 },
+    costNote: "Includes a $500 non-refundable deposit. Need-based scholarships; request them with the application",
+    selectivity: "Selective (about 80 students)",
+    eligibility: {
+      grades: null,
+      gradesLabel: "Under 18 at the end of the program",
+      minAge: null,
+      citizenship: "International students accepted",
+      location: null,
+    },
+    format: [{ kind: "in-person", place: "Bentley University, Boston, MA" }],
+    dates: "June 28 to July 17, 2027",
+    startDate: "2027-06-28",
+    deadline: "2027-01-18",
+    deadlineNote: "Early decision. Regular decision Mar 15, 2027; later applications are reviewed within 21 days",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Online application form" },
+        { label: "Short coding challenge" },
+        { label: "Video interview with the admissions director" },
+        { label: "Scholarship request, if needed (with the application)" },
+      ],
+    },
+    officialUrl: "https://education.wolfram.com/summer-research-high-school/admission/",
+    lastVerified: "2026-12-05",
+  },
+  {
+    id: "stanford-aimi-internship",
+    name: "AIMI Summer Research Internship",
+    host: "Stanford Center for Artificial Intelligence in Medicine & Imaging (AIMI)",
+    category: "university",
+    interests: ["cs-ai", "medicine-health", "research"],
+    cost: "Paid",
+    amount: { text: "$3,000", year: 2027 },
+    costNote: "$50 application fee. Need-based aid for U.S. residents; the aid application is due Jan 15, 2027",
+    selectivity: "Application required",
+    eligibility: {
+      grades: [9, 10, 11],
+      gradesLabel: "Entering grades 9 to 12 in fall 2027. Strong programming skills required",
+      minAge: "Older than 14 by the start of the session",
+      citizenship: "U.S. and international students",
+      location: null,
+    },
+    format: [{ kind: "online" }],
+    dates: "Two-week online sessions: June 14 to 25 or July 12 to 23, 2027",
+    startDate: "2027-06-14",
+    deadline: "2027-02-01",
+    deadlineNote: "11:59 p.m. PT. Financial aid applications due Jan 15, 2027",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Online application with short-answer essays" },
+        { label: "Unofficial transcript" },
+        { label: "Recommendation from a teacher, research mentor or counselor", due: "2027-02-08" },
+        { label: "$50 application fee (waived with financial aid)" },
+      ],
+    },
+    officialUrl: "https://aimi.stanford.edu/education/summer-research-internship",
+    lastVerified: "2026-12-05",
+  },
+  {
+    id: "stanford-explore",
+    name: "Stanford EXPLORE Lecture Series",
+    host: "Stanford Medicine",
+    category: "university",
+    interests: ["medicine-health", "biology"],
+    cost: "Paid",
+    amount: null,
+    costNote: "2027 fees not posted yet. Financial aid for the online program only",
+    selectivity: "First come, first served",
+    eligibility: {
+      grades: [9, 10, 11, 12],
+      gradesLabel: "Current 9th to 12th graders. At least a year of high school biology expected",
+      minAge: null,
+      citizenship: "U.S. citizen or permanent resident living in the U.S.",
+      location: null,
+    },
+    format: [{ kind: "bay-area", place: "Stanford, CA" }, { kind: "online" }],
+    dates: "July 6 to 30, 2027, 9am to noon PT (in person or on Zoom)",
+    startDate: "2027-07-06",
+    deadline: null,
+    deadlineNote: "Registration opens Mar 1, 2027 at 9am PT and closes when full",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Online registration" },
+        { label: "High school transcript" },
+        { label: "Brief essay on why you want to take part" },
+      ],
+    },
+    officialUrl: "https://med.stanford.edu/explore/explore-registration.html",
+    lastVerified: "2026-12-05",
+  },
   // --- Build Your Own
   {
     id: "berkeley-bbay",
@@ -1486,7 +1621,7 @@ export const summerPrograms: SummerProgram[] = [
       ],
     },
     officialUrl: "https://haas.berkeley.edu/business-academy/high-school/high-school-entrepreneurship/apply-now-copy/",
-    lastVerified: "2026-12-04",
+    lastVerified: "2026-12-05",
   },
   {
     id: "launchx",
@@ -1773,7 +1908,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     },
     {
       url: "https://k12education.lbl.gov/programs/high-school/experiences-in-research",
-      evidence: ["Applications will open early February 2027.", "paid internships", "This program is for current 11th and 12th grade students enrolled in Northern California"],
+      evidence: ["Applications will open early February 2027.", "paid internships", "This program is for current 11th and 12th grade students enrolled in Northern California", "$500", "Applicants must be at least 16 years old by June 14, 2027.", "Internship dates are from mid June - late July."],
     },
   ],
   asdrp: [
@@ -1817,8 +1952,8 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
   ],
   "stanford-summer-institutes": [
     {
-      url: "https://summerinstitutes.spcs.stanford.edu/admissions",
-      evidence: ["We require unofficial transcripts", "$65 Application Fee"],
+      url: "https://summerinstitutes.spcs.stanford.edu/admissions-si",
+      evidence: ["We require unofficial transcripts", "$65 Application Fee", "Application Deadline Thursday, March 4, 2027 at 11:59pm Pacific Time"],
     },
     {
       url: "https://summerinstitutes.spcs.stanford.edu/",
@@ -1838,11 +1973,12 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
         "Thursday, January 7, 2027 at 11:59 pm Pacific Time",
         "Participants who will be 18 years or older during the program are not eligible for SUMaC residential but are eligible for SUMaC online.",
         "from Fall 2024 through Fall 2026",
+        "The admission exam is a collection of challenging proof-based math problems",
       ],
     },
     {
       url: "https://sumac.spcs.stanford.edu/",
-      evidence: ["Our application for the 2027 Stanford University Mathematics Camp (SUMaC) is now open.", "Monday, June 14–Friday, July 2, 2027", "Sunday, June 20–Friday, July 16, 2027"],
+      evidence: ["Our application for the 2027 Stanford University Mathematics Camp (SUMaC) is now open.", "Monday, June 14–Friday, July 2, 2027", "Monday, July 5–Friday, July 23, 2027", "Sunday, June 20–Friday, July 16, 2027"],
     },
     {
       url: "https://sumac.spcs.stanford.edu/sumac-tuition",
@@ -1866,6 +2002,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
         "Must be 16 years of age on or before June 20, 2027",
         "Have completed 10th or 11th grade by the start of summer classes",
         "$635",
+        "2027 fees coming soon",
       ],
     },
   ],
@@ -1886,7 +2023,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
     },
     {
       url: "https://sip.ucsc.edu/applying-to-sip/",
-      evidence: ["Friday, February 26, 2027 at 12:00 noon PST", "Application portal opens Friday, January 15, 2027", "US $68 for SIP 2027", "In-Person Research Weeks June 21–August 6, 2027"],
+      evidence: ["Friday, February 26, 2027 at 12:00 noon PST", "Application portal opens Friday, January 15, 2027", "SIP 2027 Tuition & Fees", "US $68 for SIP 2027", "In-Person Research Weeks June 21–August 6, 2027"],
     },
   ],
   rsi: [
@@ -2007,7 +2144,7 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
   "georgetown-medical-academy": [
     {
       url: "https://summer.georgetown.edu/programs/SHS19/medical-academy/",
-      evidence: ["Residential Tuition & Meals $4,433", "Commuter Tuition $3,699", "Session I: June 20-26, 2027", "Session III: July 11-17, 2027", "Minimum Age 15 years old"],
+      evidence: ["Residential Tuition & Meals $4,433", "Commuter Tuition $3,699", "Session I: June 20-26, 2027", "Session II: June 27-July 3, 2027", "Session III: July 11-17, 2027", "Minimum Age 15 years old"],
     },
   ],
   "berkeley-bbay": [
@@ -2316,6 +2453,58 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
         "TBA June 2027",
         "TBA July 2027",
         "Pages must be citizens or permanent residents of the United States",
+      ],
+    },
+  ],
+  "nasa-sees": [
+    {
+      url: "https://csr.utexas.edu/education-outreach/high-school-internships/sees/",
+      evidence: ["SEES Application Deadline: February 22, 2026", "a limited number of travel scholarships to Texas may be available"],
+    },
+    {
+      url: "https://csr.utexas.edu/education-outreach/high-school-internships/sees/eligibility/",
+      evidence: ["Open to current high school sophomores or juniors only", "Must be US citizen"],
+    },
+    {
+      url: "https://csr.utexas.edu/education-outreach/high-school-internships/sees/how-to-apply/",
+      evidence: ["The application includes essay questions.", "Upload an unofficial copy of your high school transcript or report card"],
+    },
+  ],
+  "wolfram-summer-research": [
+    {
+      url: "https://education.wolfram.com/summer-research-high-school/admission/",
+      evidence: ["June 28-July 17, 2027", "the early decision deadline on January 18", "the regular decision deadline on March 15", "students will also complete a short coding challenge", "All students must be under 18 at the end of the program."],
+    },
+    {
+      url: "https://education.wolfram.com/summer-research-high-school/faq/",
+      evidence: ["The cost of the program is $6500, including a $500 non-refundable deposit"],
+    },
+  ],
+  "stanford-aimi-internship": [
+    {
+      url: "https://aimi.stanford.edu/education/summer-research-internship",
+      evidence: [
+        "Standard application deadline: February 1, 2027 at 11:59 PM PT",
+        "Financial aid application deadline: January 15, 2027 at 11:59 PM PT",
+        "Recommendation deadline: February 8, 2027 at 11:59 PM PT",
+        "Session A: June 14-25, 2027",
+        "Session B: July 12-23, 2027",
+        "students entering grades 9-12 in fall 2027",
+        "students must be older than 14 by the start of their program session",
+        "Tuition: $3,000.",
+        "$50 application fee (waived for those eligible for financial aid)",
+      ],
+    },
+  ],
+  "stanford-explore": [
+    {
+      url: "https://med.stanford.edu/explore/explore-registration.html",
+      evidence: [
+        "registration will open March 1, 2027 for the summer 2027 program",
+        "currently in 9th-12th grade at the time of registration",
+        "must be U.S. citizens or permanent residents currently living in the U.S.",
+        "costs will be finalized by the end of Nov. 2026 and will be posted at that time",
+        "July 6-July 30th, 2027",
       ],
     },
   ],
