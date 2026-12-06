@@ -820,6 +820,39 @@ export const summerPrograms: SummerProgram[] = [
     officialUrl: "https://csr.utexas.edu/education-outreach/high-school-internships/sees/",
     lastVerified: "2026-12-05",
   },
+  {
+    id: "sf-project-pull",
+    name: "Project Pull Summer Internships",
+    host: "City and County of San Francisco",
+    category: "work",
+    interests: ["engineering", "cs-ai", "design-architecture"],
+    cost: "Stipend",
+    amount: null,
+    costNote: "Paid internships in City departments; pay rate not posted. Only 5 unpaid days off allowed",
+    selectivity: "Selective (interview)",
+    eligibility: {
+      grades: [10, 11, 12],
+      gradesLabel: "Current sophomores, juniors and seniors, with at least a 2.75 GPA from Fall 2026",
+      minAge: null,
+      citizenship: null,
+      location: "Must live or attend high school in San Francisco",
+    },
+    format: [{ kind: "bay-area", place: "San Francisco City departments" }],
+    dates: "June 14 to Aug 6, 2027 (20 hours a week; no time off in weeks 1, 7 and 8; no other jobs, sports or summer school)",
+    startDate: "2027-06-14",
+    deadline: "2027-01-25",
+    deadlineNote: "11:59 p.m. PT. Interviews March to April; decisions at the end of April 2027",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "High school internship application" },
+        { label: "Interview in March or April, if selected" },
+        { label: "Work document day on May 7, 2027, if selected" },
+      ],
+    },
+    officialUrl: "https://www.sf.gov/apply-internship-project-pull",
+    lastVerified: "2026-12-06",
+  },
   // --- University Programs
   {
     id: "stanford-summer-institutes",
@@ -2508,7 +2541,20 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
       ],
     },
   ],
-};
+  "sf-project-pull": [
+    {
+      url: "https://www.sf.gov/apply-internship-project-pull",
+      evidence: [
+        "Application Deadline: Monday, 25 January 2027 by 11:59 PM (PST)",
+        "Program Dates: 14 June 2027 - 6 August 2027",
+        "Current high school sophomores, juniors, and seniors (Academic Year 2026–2027)",
+        "Must live or attend high school in San Francisco",
+        "Minimum 2.75 GPA from Fall 2026 (Last completed semester)",
+        "Able to commit to 20 hours/week for 8 weeks",
+        "Paid summer internships in City departments for high school students",
+      ],
+    },
+  ],};
 
 /** The Build Your Own guide: general ideas, not listings, so it carries no dates or sources. */
 export const passionProjectIdeas: { id: string; title: string; summary: string; steps: string[] }[] = [

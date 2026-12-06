@@ -22,7 +22,11 @@ async function fetchOnce(url: string): Promise<Page> {
   try {
     const res = await fetch(url, { headers: { "user-agent": UA } });
     status = res.status;
-    if (res.ok) return { status, body: await res.text() };
+    // Some hosts (sf.gov) answer Node's fetch with an empty 202 bot challenge but serve curl the page.
+    if (res.ok) {
+      const body = await res.text();
+      if (body.trim()) return { status, body };
+    }
   } catch {
     // fall through to curl
   }
