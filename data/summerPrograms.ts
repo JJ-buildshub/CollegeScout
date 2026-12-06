@@ -2086,6 +2086,41 @@ export const summerPrograms: SummerProgram[] = [
     officialUrl: "https://www.aan.com/research/neuroscience-research-prize",
     lastVerified: VERIFIED_DEC,
   },
+  {
+    id: "ucsf-ssrp",
+    name: "UCSF Summer Student Research Program (SSRP)",
+    host: "UCSF, at its Oakland and San Francisco sites",
+    category: "work",
+    interests: ["medicine-health", "biology", "research"],
+    cost: "Stipend",
+    amount: { text: "Typically $4,000 to $5,000", year: 2027 },
+    costNote: "Stipends are set by the funding agencies",
+    selectivity: "Selective",
+    eligibility: {
+      grades: [10, 11, 12],
+      gradesLabel: "Grades 10 to 12 (or college) in spring 2027",
+      minAge: "16 by June 1, 2027",
+      citizenship: "U.S. citizen or permanent resident",
+      location: "Must attend in person in the Bay Area for all 8 weeks. For students who are economically, educationally or medically disadvantaged (first-generation college counts)",
+    },
+    format: [{ kind: "bay-area", place: "Oakland and San Francisco, CA" }],
+    dates: "June 7 to July 30, 2027",
+    startDate: "2027-06-07",
+    deadline: "2027-02-12",
+    deadlineNote: null,
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Online application" },
+        { label: "Recent transcript (unofficial is fine)" },
+        { label: "Personal essay, up to 500 words" },
+        { label: "Resume, up to 2 pages" },
+        { label: "Recommendation form from a teacher" },
+      ],
+    },
+    officialUrl: "https://summerstudents.ucsf.edu/",
+    lastVerified: VERIFIED_DEC,
+  },
 ];
 
 /**
@@ -2903,6 +2938,18 @@ export const summerProgramSources: Record<string, { url: string; evidence: strin
         "Students must be enrolled in and attending secondary school (grades 9-12) in the United States, regardless of age.",
         "Each winner will receive a $1,000 prize",
         "Maximum 300-word abstract",
+      ],
+    },
+  ],
+  "ucsf-ssrp": [
+    {
+      url: "https://summerstudents.ucsf.edu/",
+      evidence: [
+        "The applications cycle will close on February 12, 2027.",
+        "The 2027 SSRP will run from June 7, 2027 to July 30, 2027 (8 weeks).",
+        "typically range from $4,000 to $5,000",
+        "Will be 16 years old or older on June 1, 2027",
+        "Will be enrolled in grades 10-12 or an accredited 2- or 4-year undergraduate program in Spring 2027",
       ],
     },
   ],
