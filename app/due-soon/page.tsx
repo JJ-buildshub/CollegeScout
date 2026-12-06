@@ -8,6 +8,7 @@ import { PlanTabs } from "@/components/SectionTabs";
 import PageHeader from "@/components/PageHeader";
 import SaveToPlanButton from "@/components/SaveToPlanButton";
 import { useGradeFilter } from "@/lib/gradeFilter";
+import { useSessionFilter } from "@/lib/sessionFilter";
 import type { Grade } from "@/lib/types";
 import { daysUntil, upcoming as upcomingItems, type DueItem } from "@/lib/dueSoon";
 import { formatSummerDate } from "@/lib/summer";
@@ -59,8 +60,8 @@ export default function DueSoonPage() {
   const [gradeFilter, setGradeFilter] = useGradeFilter();
   const grade = gradeFilter === null ? "all" : String(gradeFilter);
   const setGrade = (value: string) => setGradeFilter(value === "all" ? null : (Number(value) as Grade));
-  const [kind, setKind] = useState("all");
-  const [showAll, setShowAll] = useState(false);
+  const [kind, setKind] = useSessionFilter<string>("dueSoon.kind", "all", ["all", "Scholarship", "Internship or program"]);
+  const [showAll, setShowAll] = useSessionFilter<boolean>("dueSoon.showAll", false);
 
   const upcoming = useMemo(() => {
     if (!today) return [];
