@@ -72,7 +72,8 @@ export function summerComparator(sort: SummerSort, today: Date | null) {
  * (data/colleges.json). Hosts that aren't a college on the site (labs, agencies, UCSF) are left out.
  */
 const COLLEGE_PROGRAM_IDS: Record<string, string[]> = {
-  "stanford-university": ["stanford-simr", "stanford-summer-institutes", "stanford-sumac", "rsi"],
+  "stanford-university": ["stanford-simr", "stanford-summer-institutes", "stanford-sumac", "rsi", "stanford-aimi-internship", "stanford-explore"],
+  "university-of-texas-at-austin": ["nasa-sees"],
   "massachusetts-institute-of-technology": ["mites-summer", "rsi"],
   "uc-berkeley": ["berkeley-pre-college", "berkeley-bbay"],
   "uc-santa-cruz": ["ucsc-sip", "cosmos"],
