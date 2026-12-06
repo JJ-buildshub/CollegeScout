@@ -34,11 +34,21 @@ import {
 
 const CHECK_SITE = "Check official site";
 
-const TABS: { id: SummerCategory; label: string }[] = [
+type SummerTab = SummerCategory | "all";
+
+const TABS: { id: SummerTab; label: string }[] = [
+  { id: "all", label: "All" },
   { id: "work", label: "Work Experience" },
   { id: "university", label: "University Programs" },
   { id: "build", label: "Build Your Own" },
 ];
+
+/** Shown on each card in the All tab, so the kinds can still be told apart in one list. */
+const CATEGORY_LABEL: Record<SummerCategory, string> = {
+  work: "Work Experience",
+  university: "University Program",
+  build: "Build Your Own",
+};
 
 const COST_STYLE: Record<SummerCost, string> = {
   Free: "bg-gold-100 text-gold-700",
@@ -72,7 +82,7 @@ function Row({ label, value, note }: { label: string; value: string | null; note
   );
 }
 
-function ProgramCard({ program, today }: { program: SummerProgram; today: Date | null }) {
+function ProgramCard({ program, today, showCategory }: { program: SummerProgram; today: Date | null; showCategory: boolean }) {
   const { eligibility, deadline } = program;
   const passed = today && deadline && new Date(`${deadline}T23:59:59`) < today;
   const deadlineText = deadline ? `${passed ? "Closed " : ""}${formatSummerDate(deadline)}` : null;
@@ -91,7 +101,10 @@ function ProgramCard({ program, today }: { program: SummerProgram; today: Date |
         {isBayArea(program) && <span className="rounded-full bg-sand-100 px-2.5 py-1 text-xs font-semibold text-slate-600">Bay Area</span>}
       </div>
 
-      <h3 className="mt-3 text-lg font-extrabold leading-snug tracking-tight text-navy-900">{program.name}</h3>
+      {showCategory && (
+        <p className="mt-3 text-xs font-bold uppercase tracking-wide text-slate-500">{CATEGORY_LABEL[program.category]}</p>
+      )}
+      <h3 className={clsx(showCategory ? "mt-1" : "mt-3", "text-lg font-extrabold leading-snug tracking-tight text-navy-900")}>{program.name}</h3>
       <p className="text-sm font-medium text-slate-500">{program.host}</p>
       {program.costNote && <p className="mt-2 text-xs leading-snug text-slate-500">{program.costNote}</p>}
 
@@ -193,7 +206,7 @@ function ProjectGuide() {
 
 export default function SummerPage() {
   const today = useToday();
-  const [tab, setTab] = useSessionFilter<SummerCategory>("summer.tab", "work", TABS.map((t) => t.id));
+  const [tab, setTab] = useSessionFilter<SummerTab>("summer.tab", "all", TABS.map((t) => t.id));
   const [cost, setCost] = useSessionFilter<string>("summer.cost", "all", ["all", "Free", "Stipend", "Paid"]);
   const [interest, setInterest] = useSessionFilter<string>("summer.interest", "all", ["all", ...summerInterests]);
   const [gradeFilter, setGradeFilter] = useGradeFilter();
@@ -205,7 +218,7 @@ export default function SummerPage() {
   const shown = useMemo(
     () =>
       summerPrograms
-        .filter((p) => p.category === tab)
+        .filter((p) => tab === "all" || p.category === tab)
         .filter((p) => cost === "all" || p.cost === cost)
         .filter((p) => interest === "all" || p.interests.includes(interest as SummerInterest))
         .filter((p) => grade === "all" || matchesGrade(p, Number(grade) as SummerGrade))
@@ -290,7 +303,7 @@ export default function SummerPage() {
       ) : (
         <div className="grid gap-4 lg:grid-cols-2">
           {shown.map((program) => (
-            <ProgramCard key={program.id} program={program} today={today} />
+            <ProgramCard key={program.id} program={program} today={today} showCategory={tab === "all"} />
           ))}
         </div>
       )}
