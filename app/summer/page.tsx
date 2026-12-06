@@ -219,7 +219,7 @@ export default function SummerPage() {
 
   return (
     <div className="space-y-6">
-      <PageHeader title="Internships & Programs">
+      <PageHeader title={`Internships & Programs (${summerPrograms.length})`}>
         <p>
           Make your summer count: internships, college programs and projects for summer 2027.{" "}
           <Link href="/due-soon" className="font-semibold text-navy-900 underline underline-offset-2 hover:text-gold-600">
@@ -241,7 +241,7 @@ export default function SummerPage() {
               tab === id ? "bg-navy-900 text-gold-400" : "bg-white text-slate-600 ring-1 ring-slate-200 hover:bg-slate-100 hover:text-navy-900"
             )}
           >
-            {label}
+            {label} ({summerPrograms.filter((p) => p.category === id).length})
           </button>
         ))}
       </div>
