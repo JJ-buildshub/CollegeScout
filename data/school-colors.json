@@ -1,0 +1,23 @@
+{
+  "_note": "Primary brand colour per school, only where read from the school's own brand guidelines page. A school with no entry uses the site's dark green. Checked by scripts/check-school-colors.mjs: white text on every colour must reach 4.5:1.",
+  "colors": {
+    "ucla": {
+      "hex": "#2774AE",
+      "name": "UCLA Blue",
+      "source": "https://brand.ucla.edu/identity/colors/",
+      "checked": "2026-12-17"
+    },
+    "university-of-central-florida": {
+      "hex": "#000000",
+      "name": "Black",
+      "source": "https://www.ucf.edu/brand/brand-assets/colors/",
+      "checked": "2026-12-17"
+    },
+    "arizona-state-university": {
+      "hex": "#8C1D40",
+      "name": "ASU Maroon",
+      "source": "https://brandguide.asu.edu/elements-guidelines/design/color",
+      "checked": "2026-12-17"
+    }
+  }
+}

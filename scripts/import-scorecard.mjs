@@ -49,7 +49,6 @@ const BASE_FIELDS = [
   "cost.avg_net_price.overall",
   "cost.avg_net_price.public",
   "cost.avg_net_price.private",
-  "cost.avg_net_price.consumer.overall_median",
   "cost.net_price.public.by_income_level.0-30000",
   "cost.net_price.public.by_income_level.30001-48000",
   "cost.net_price.public.by_income_level.48001-75000",
@@ -200,7 +199,10 @@ function pickNetPriceOverall(result, ownership) {
     ownership === 1
       ? ["cost.avg_net_price.public", result["latest.cost.avg_net_price.public"]]
       : ["cost.avg_net_price.private", result["latest.cost.avg_net_price.private"]],
-    ["cost.avg_net_price.consumer.overall_median", result["latest.cost.avg_net_price.consumer.overall_median"]],
+    // Deliberately no fallback to cost.avg_net_price.consumer.overall_median:
+    // that is a median across many schools, not this school's own average,
+    // and two records once stored it as if it were (same $17,140.50 for
+    // Hillsdale and West Point). No school-level average means null.
   ];
   for (const [field, value] of candidates) {
     if (value != null) return { field, value };

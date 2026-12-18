@@ -2787,8 +2787,10 @@ export const summerPrograms: SummerProgram[] = [
  * for them every day, and a line that has disappeared means the page changed and the listing needs another
  * look. A program with a blank deadline quotes what its page says instead (a closed 2026 cycle, say), so
  * the same check reports when the 2027 dates go up. Every program in summerPrograms needs an entry here.
+ * `manual: true` marks a page that refuses automated requests or fills its text in with JavaScript: a
+ * person read it in a browser on the program's `lastVerified` date, and the daily check skips it.
  */
-export const summerProgramSources: Record<string, { url: string; evidence: string[] }[]> = {
+export const summerProgramSources: Record<string, { url: string; manual?: true; evidence: string[] }[]> = {
   "nih-sip": [
     {
       url: "https://www.training.nih.gov/research-training/pb/sip/",

@@ -35960,11 +35960,8 @@
     "ipedsUnitId": 170286,
     "scorecard": {
       "netPriceOverall": {
-        "value": 17140.5,
-        "provenance": {
-          "source": "College Scorecard (latest.cost.avg_net_price.consumer.overall_median)",
-          "year": "award year not identified (checked 2020–2026)"
-        }
+        "value": null,
+        "provenance": null
       },
       "netPriceByIncomeBand": {
         "value": null,
@@ -45011,11 +45008,8 @@
     "ipedsUnitId": 197036,
     "scorecard": {
       "netPriceOverall": {
-        "value": 17140.5,
-        "provenance": {
-          "source": "College Scorecard (latest.cost.avg_net_price.consumer.overall_median)",
-          "year": "award year not identified (checked 2020–2026)"
-        }
+        "value": null,
+        "provenance": null
       },
       "netPriceByIncomeBand": {
         "value": null,

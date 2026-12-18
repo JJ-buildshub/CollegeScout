@@ -21,7 +21,7 @@ export default function HomeDueSoon() {
     <section className="rounded-3xl border border-slate-200 bg-white px-6 py-8 shadow-card sm:px-10">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <h2 className="font-display text-2xl font-extrabold tracking-tight text-navy-900 sm:text-[28px]">Scholarship, internship and program deadlines</h2>
-        <Link href="/due-soon" className="inline-flex items-center gap-1 text-sm font-semibold text-navy-900 underline underline-offset-2 hover:text-gold-600">
+        <Link href="/due-soon" className="inline-flex min-h-11 items-center gap-1 text-sm font-semibold text-navy-900 underline underline-offset-2 hover:text-gold-600">
           See every deadline <ArrowRight className="h-4 w-4" aria-hidden="true" />
         </Link>
       </div>
@@ -30,11 +30,11 @@ export default function HomeDueSoon() {
           <li key={item.key} className="flex flex-wrap items-baseline justify-between gap-x-4 gap-y-1 py-3 first:pt-0 last:pb-0">
             <div className="min-w-0">
               {item.external ? (
-                <a href={item.href} target="_blank" rel="noopener noreferrer" className="text-base font-bold text-navy-900 hover:text-gold-600">
+                <a href={item.href} target="_blank" rel="noopener noreferrer" className="py-3.5 text-base font-bold text-navy-900 hover:text-gold-600">
                   {item.name}
                 </a>
               ) : (
-                <Link href={item.href} className="text-base font-bold text-navy-900 hover:text-gold-600">
+                <Link href={item.href} className="py-3.5 text-base font-bold text-navy-900 hover:text-gold-600">
                   {item.name}
                 </Link>
               )}
