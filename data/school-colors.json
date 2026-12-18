@@ -18,6 +18,13 @@
       "name": "ASU Maroon",
       "source": "https://brandguide.asu.edu/elements-guidelines/design/color",
       "checked": "2026-12-17"
+    },
+    "university-of-texas-at-austin": {
+      "hex": "#BF5700",
+      "name": "Burnt Orange",
+      "source": "https://www.utexas.edu/",
+      "note": "Read from the --ut-burntorange custom property in the site stylesheet",
+      "checked": "2026-12-17"
     }
   }
 }
