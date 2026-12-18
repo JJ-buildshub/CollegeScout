@@ -1,5 +1,6 @@
 import { ExternalLink } from "lucide-react";
 import type { College } from "@/lib/types";
+import { INCOME_BANDS as BANDS, formatUsd } from "@/lib/netPrice";
 
 /**
  * Financial aid gets its own section rather than sitting inside Cost, because
@@ -10,18 +11,6 @@ import type { College } from "@/lib/types";
  * household income, which is the honest version: a family can find their own
  * row instead of being handed someone else's average.
  */
-const BANDS: { key: string; label: string }[] = [
-  { key: "0-30000", label: "Under $30,000" },
-  { key: "30001-48000", label: "$30,001 – $48,000" },
-  { key: "48001-75000", label: "$48,001 – $75,000" },
-  { key: "75001-110000", label: "$75,001 – $110,000" },
-  { key: "110001-plus", label: "Over $110,000" },
-];
-
-function formatUsd(n: number): string {
-  return n < 0 ? `-$${Math.abs(n).toLocaleString()}` : `$${n.toLocaleString()}`;
-}
-
 export default function FinancialAid({ college }: { college: College }) {
   const band = college.scorecard?.netPriceByIncomeBand ?? null;
   const rows = band?.value
