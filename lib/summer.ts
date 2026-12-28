@@ -72,14 +72,14 @@ export function summerComparator(sort: SummerSort, today: Date | null) {
  * (data/colleges.json). Hosts that aren't a college on the site (labs, agencies, UCSF) are left out.
  */
 const COLLEGE_PROGRAM_IDS: Record<string, string[]> = {
-  "stanford-university": ["stanford-simr", "stanford-summer-institutes", "stanford-sumac", "rsi", "stanford-aimi-internship", "stanford-explore", "stanford-harris-neuro", "stanford-cni-x", "stanford-jazz-institute"],
+  "stanford-university": ["stanford-simr", "stanford-summer-institutes", "stanford-sumac", "rsi", "stanford-aimi-internship", "stanford-explore", "stanford-harris-neuro", "stanford-cni-x", "stanford-jazz-institute", "emerging-writers-institute"],
   "university-of-texas-at-austin": ["nasa-sees"],
   "massachusetts-institute-of-technology": ["mites-summer", "rsi", "mit-primes-usa", "mit-think"],
-  "uc-berkeley": ["berkeley-pre-college", "berkeley-bbay"],
+  "uc-berkeley": ["berkeley-pre-college", "berkeley-bbay", "lawrence-hall-teen-research", "bawp-teen-writing", "emerging-writers-institute"],
   "uc-santa-cruz": ["ucsc-sip", "cosmos"],
   "uc-davis": ["cosmos"],
   "uc-irvine": ["cosmos"],
-  ucla: ["cosmos"],
+  ucla: ["cosmos", "emerging-writers-institute"],
   "uc-merced": ["cosmos"],
   "uc-san-diego": ["cosmos"],
   "carnegie-mellon-university": ["cmu-sams", "cmu-ai-scholars", "cmu-cs-scholars"],
@@ -89,6 +89,8 @@ const COLLEGE_PROGRAM_IDS: Record<string, string[]> = {
   "university-of-notre-dame": ["notre-dame-leadership"],
   "georgetown-university": ["georgetown-medical-academy"],
   "babson-college": ["babson-summer-study"],
+  "duke-university": ["duke-pre-college"],
+  "santa-clara-university": ["scu-mobi"],
   "university-of-delaware": ["diamond-challenge"],
 };
 
