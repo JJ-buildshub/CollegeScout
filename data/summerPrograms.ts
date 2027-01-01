@@ -1029,7 +1029,7 @@ export const summerPrograms: SummerProgram[] = [
       ],
     },
     officialUrl: "https://sip.ucsc.edu/applying-to-sip/",
-    lastVerified: "2026-12-05",
+    lastVerified: "2027-01-01",
   },
   {
     id: "rsi",
@@ -1893,6 +1893,106 @@ export const summerPrograms: SummerProgram[] = [
     officialUrl: "https://sfcm.edu/study/summer-sfcm",
     lastVerified: "2026-12-28",
   },
+  {
+    id: "interlochen-arts-camp",
+    name: "Interlochen Arts Camp (high school programs)",
+    host: "Interlochen Center for the Arts",
+    category: "university",
+    interests: ["music-performing", "visual-arts", "media-communication"],
+    cost: "Paid",
+    amount: { text: "$2,125 for 1 week, $7,550 for 3 weeks, $10,500 for 6 weeks", year: 2027 },
+    costNote: "$65 application fee. Need and merit aid for programs longer than a week. Full-tuition scholarships for orchestra and band musicians are for the six-week programs",
+    selectivity: "Audition or portfolio for some programs",
+    eligibility: {
+      grades: [9, 10, 11, 12],
+      gradesLabel: "Current grades 9 to 12",
+      minAge: null,
+      citizenship: null,
+      location: null,
+    },
+    format: [{ kind: "in-person", place: "Interlochen, MI" }],
+    dates: "One-week intensives June 19 to 25; three weeks June 27 to July 17 or July 18 to Aug 8; six weeks June 27 to Aug 8, 2027",
+    startDate: "2027-06-19",
+    deadline: "2027-01-15",
+    deadlineNote: "Priority deadline, required for full-tuition scholarships. Later applications accepted until programs fill",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Online application and $65 fee" },
+        { label: "Audition or portfolio, if your program needs one" },
+        { label: "Federal tax return, if you want need-based aid" },
+      ],
+    },
+    officialUrl: "https://www.interlochen.org/summer-camp/admission/how-to-apply",
+    lastVerified: "2027-01-01",
+  },
+  {
+    id: "ucsb-sra",
+    name: "Summer Research Academies (SRA)",
+    host: "UC Santa Barbara",
+    category: "university",
+    interests: ["research", "many-subjects"],
+    cost: "Paid",
+    amount: { text: "$10,299 with housing and meals, $3,900 for local commuters", year: 2027 },
+    costNote: "Plus a $75 application fee. Housing and meal prices could still change. Need-based aid available, with priority for California residents",
+    selectivity: "Selective (3.6 weighted GPA or higher)",
+    eligibility: {
+      grades: [9, 10, 11],
+      gradesLabel: "Current grades 9 to 11",
+      minAge: null,
+      citizenship: null,
+      location: null,
+    },
+    format: [{ kind: "in-person", place: "Santa Barbara, CA" }],
+    dates: "June 25 to July 23, 2027",
+    startDate: "2027-06-25",
+    deadline: "2027-03-02",
+    deadlineNote: "Priority deadline Feb 9, 2027. Late deadline Mar 29",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Online application with short responses" },
+        { label: "Transcript with fall 2026 grades" },
+        { label: "Personal statement (500 words or less)" },
+      ],
+    },
+    officialUrl: "https://www.summer.ucsb.edu/programs/summer-research-academies/admissions",
+    lastVerified: "2027-01-01",
+  },
+  {
+    id: "buti-oboe-workshop",
+    name: "Tanglewood Institute Oboe Workshop",
+    host: "Boston University Tanglewood Institute",
+    category: "university",
+    interests: ["music-performing"],
+    cost: "Paid",
+    amount: { text: "$4,270 with room and board", year: 2027 },
+    costNote: "$80 application fee. Rates await final approval. Scholarship application is part of the main application",
+    selectivity: "Audition",
+    eligibility: {
+      grades: null,
+      gradesLabel: "Set by age, not grade",
+      minAge: "14 to 20",
+      citizenship: null,
+      location: null,
+    },
+    format: [{ kind: "in-person", place: "Lenox, MA" }],
+    dates: "June 18 to 30, 2027",
+    startDate: "2027-06-18",
+    deadline: "2027-01-15",
+    deadlineNote: "Later applications are reviewed only if space is left",
+    toSubmit: {
+      year: 2027,
+      items: [
+        { label: "Online application and $80 fee" },
+        { label: "Live or video audition: two contrasting solos plus set orchestral excerpts" },
+        { label: "Written and video personal statements" },
+        { label: "Recommender's email address" },
+      ],
+    },
+    officialUrl: "https://www.bu.edu/cfa/tanglewood/admissions/",
+    lastVerified: "2027-01-01",
+  },
   // --- Build Your Own
   {
     id: "berkeley-bbay",
@@ -1923,11 +2023,11 @@ export const summerPrograms: SummerProgram[] = [
         { label: "One essay (500 words or less)" },
         { label: "Two-minute video essay" },
         { label: "Transcript covering the past two years" },
-        { label: "Two teacher recommendations (priority round due Dec 4, 2026)" },
+        { label: "Two teacher recommendations", due: "2027-01-13" },
       ],
     },
     officialUrl: "https://haas.berkeley.edu/business-academy/high-school/high-school-entrepreneurship/apply-now-copy/",
-    lastVerified: "2026-12-05",
+    lastVerified: "2027-01-01",
   },
   {
     id: "launchx",
@@ -3329,7 +3429,7 @@ export const summerProgramSources: Record<string, { url: string; manual?: true; 
     },
     {
       url: "https://sip.ucsc.edu/applying-to-sip/",
-      evidence: ["Friday, February 26, 2027 at 12:00 noon PST", "Application portal opens Friday, January 15, 2027", "SIP 2027 Tuition & Fees", "US $68 for SIP 2027", "In-Person Research Weeks June 21–August 6, 2027"],
+      evidence: ["Friday, February 26, 2027 at 12:00 noon PST", "Application portal opens Friday, January 15, 2027", "SIP 2027 Tuition & Fees", "non-refundable application fee ($68 USD)", "In-Person Research Weeks June 21–August 6, 2027"],
     },
   ],
   rsi: [
@@ -3456,14 +3556,14 @@ export const summerProgramSources: Record<string, { url: string; manual?: true; 
   "berkeley-bbay": [
     {
       url: "https://haas.berkeley.edu/business-academy/high-school/high-school-entrepreneurship/apply-now-copy/",
-      evidence: ["All teacher recommendations must be submitted by 8:59 PM PST on Friday, December 4th.", "The essay must be 500 words or less", "The video essay should not exceed two minutes.", "A non-refundable $100 application fee"],
+      evidence: ["Round 2 teacher recommendation deadline: January 13, 2027 at 11:59 PM", "The essay must be 500 words or less", "The video essay should not exceed two minutes.", "A non-refundable $100 application fee"],
     },
     {
       url: "https://haas.berkeley.edu/business-academy/high-school/high-school-entrepreneurship/apply-now-copy/",
       evidence: [
         "Round 2 application window: December 7, 2026 at 8:00 AM – January 10, 2027 at 11:59 PM",
         "Priority application deadline: November 29, 2026 at 11:59 PM",
-        "Decisions release: Starting February 05, 2027",
+        "Decision release: Starting February 05, 2027",
         "HSEN 1: June 13 – June 26, 2027",
       ],
     },
@@ -4326,6 +4426,80 @@ export const summerProgramSources: Record<string, { url: string; manual?: true; 
       url: "https://www.polygence.org/",
       evidence: [
         "pairs middle and high school students one-on-one with vetted PhD-level mentors",
+      ],
+    },
+  ],
+  "interlochen-arts-camp": [
+    {
+      url: "https://www.interlochen.org/summer-camp/admission/how-to-apply",
+      evidence: [
+        "Priority Application Deadline: Jan. 15",
+        "June 19 - June 25",
+        "June 27 - Aug. 8",
+        "June 27 - July 17",
+        "July 18 - Aug. 8",
+        "High School Programs and One-Week Intensives (students currently in grades 9-12)",
+      ],
+    },
+    {
+      url: "https://www.interlochen.org/summer-camp/admission/tuition-and-financial-aid",
+      evidence: [
+        "$2,125",
+        "$7,550",
+        "$10,500",
+        "One-week Intensive programs are not eligible for financial aid.",
+      ],
+    },
+    {
+      url: "https://www.interlochen.org/summer-camp/admission/tuition-and-financial-aid/interlochen-orchestral-scholars",
+      evidence: [
+        "Applicants auditioning for the six-week",
+      ],
+    },
+  ],
+  "ucsb-sra": [
+    {
+      url: "https://www.summer.ucsb.edu/programs/summer-research-academies/admissions",
+      evidence: [
+        "June 25 – July 23, 2027",
+        "February 9, 2027",
+        "March 2, 2027",
+        "March 29, 2027",
+        "High school student in the 9th, 10th, or 11th grade",
+        "Have a minimum 3.60 academic weighted GPA requirement",
+      ],
+    },
+    {
+      url: "https://www.summer.ucsb.edu/programs/summer-research-academies/cost-of-attendance",
+      evidence: [
+        "2027 Program Cost Breakdown",
+        "$1,500 Enrollment Deposit",
+        "$2,400 Remainder of Tuition and Program Fees",
+        "$6,399 Housing and Meal Fees",
+      ],
+    },
+  ],
+  "buti-oboe-workshop": [
+    {
+      url: "https://www.bu.edu/cfa/tanglewood/program/oboe-workshop/",
+      evidence: [
+        "Friday, June 18 – Wednesday, June 30, 2027",
+        "Ages 14—20",
+      ],
+    },
+    {
+      url: "https://www.bu.edu/cfa/tanglewood/admissions/",
+      evidence: [
+        "January 15, 2027",
+        "Application Fee of $80",
+        "Two contrasting solo works that best demonstrate",
+      ],
+    },
+    {
+      url: "https://www.bu.edu/cfa/tanglewood/admissions/tuition-fees/",
+      evidence: [
+        "2027 Tuition & Fees",
+        "$4,270",
       ],
     },
   ],

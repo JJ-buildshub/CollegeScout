@@ -90,6 +90,8 @@ const COLLEGE_PROGRAM_IDS: Record<string, string[]> = {
   "georgetown-university": ["georgetown-medical-academy"],
   "babson-college": ["babson-summer-study"],
   "duke-university": ["duke-pre-college"],
+  "uc-santa-barbara": ["ucsb-sra"],
+  "boston-university": ["buti-oboe-workshop"],
   "santa-clara-university": ["scu-mobi"],
   "university-of-delaware": ["diamond-challenge"],
 };
